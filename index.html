@@ -61,6 +61,7 @@
         appId = '189954079'
       }
       var languageCode = new URLSearchParams(location.search).get('ln')
+      if (!languageCode) { languageCode = "en"; }
       if (languageCode == "zh") {
         languageCode = "zh-hk"
       }
